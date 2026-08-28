@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Loop</title>
+</head>
+<body>
+    <h1>Good Code</h1>
+
+    <h2>Daftar Buah</h2>
+    <ul id='daftar-buah'></ul>
+    
+    <h2>Daftar Siswa</h2>
+    <ul id="daftar-siswa"></ul>
+
+    <script>
+        const buah = ["Apel" , "Jeruk", "Melon"];
+        const siswa = ["Johannes", "Bryan", "Jonathan"]; // declare array
+
+        function renderList(arrayData, idTarget){
+            const container = document.getElementById(idTarget);
+            for(const item of arrayData){
+                const li = document.createElement("li");
+                li.textContent = item;
+                container.appendChild(li); // definisi function
+            }
+        }
+
+        renderList(buah, "daftar-buah");
+        renderList(siswa, "daftar-siswa") // call function 
+
+    </script>
+    
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Loop</title>
+</head>
+<body>
+    <h1>Poor Code</h1>
+
+    <h2>Daftar Buah</h2>
+    <ul id='daftar-buah'></ul>
+    
+    <h2>Daftar Siswa</h2>
+    <ul id="daftar-siswa"></ul>
+
+    <script>
+       const buah = ["Apel" , "Jeruk", "Melon"];
+
+        const listBuahUl= document.getElementById("daftar-buah");
+
+        for(const item of buah){
+            const li = document.createElement("li");
+            li.textContent = item;
+            listBuahUl.appendChild(li);
+        }
+
+        const siswa = ["Johannes", "Bryan", "Jonathan"];
+
+        const listSiswaUl= document.getElementById("daftar-siswa");
+
+        for(const item of siswa){
+            const li = document.createElement("li");
+            li.textContent = item;
+            listSiswaUl.appendChild(li);
+        }
+    </script>
+</body>
+</html>
